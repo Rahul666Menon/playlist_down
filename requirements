@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic
+spotdl
+streamlit
+requests
